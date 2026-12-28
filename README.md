@@ -1,2 +1,3 @@
 # MEGHNANOVA-
-Satellite Collision Decision-Support Prototype for Meghna-Sat 1.Visibility
+Interactive Satellite Collision Decision-Support Prototype
+Visibility: Public
